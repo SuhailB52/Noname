@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26070f">
+<title>یلدای نیکی ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--wine:#26070f;--wine2:#450d1d;--gold:#e8c77a;--cream:#fff0d4;--rose:#e88b9c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:"Vazirmatn",Tahoma,sans-serif;background:radial-gradient(ellipse at 50% 0%,#64172b 0%,#310b17 42%,#16040a 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.38;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 80% 13%,#fff 99%,transparent),radial-gradient(2px 2px at 67% 38%,#f5d99a 99%,transparent),radial-gradient(1px 1px at 24% 67%,#fff 99%,transparent),radial-gradient(1px 1px at 91% 76%,#fff 99%,transparent);background-size:220px 190px}
+.wrap{width:min(720px,92%);margin:auto;padding:48px 0 60px;text-align:center;position:relative}
+.moon{width:78px;height:78px;border-radius:50%;margin:0 auto 18px;background:radial-gradient(circle at 35% 35%,#fff4d5,#d8ad62 72%);box-shadow:0 0 38px #e8c77a66}
+.kicker{color:var(--gold);letter-spacing:3px;font-size:.8rem}
+h1{font-size:clamp(2rem,8vw,3.7rem);line-height:1.35;margin:12px 0;color:#f3d58d;text-shadow:0 3px 24px #e4b65a55}
+.sub{color:#f5dce0;font-size:1.05rem;line-height:2;margin:0 auto 28px}
+.pomegranate{font-size:3.2rem;filter:drop-shadow(0 0 14px #d42d4e66);margin:8px}
+button{font:inherit;border:1px solid #e8c77a99;border-radius:999px;padding:13px 25px;background:linear-gradient(135deg,#e8c77a,#bd873e);color:#32101a;font-weight:800;cursor:pointer;box-shadow:0 8px 28px #0005;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.07)}
+button:disabled{opacity:.6;cursor:default;transform:none}
+.panel{margin:32px auto 0;padding:clamp(20px,5vw,38px);background:linear-gradient(145deg,#fff4df0d,#fff4df06);border:1px solid #e8c77a55;border-radius:24px;box-shadow:0 20px 60px #0004;backdrop-filter:blur(8px);text-align:right}
+.panel h2{text-align:center;color:var(--gold);font-size:1.55rem;margin:0 0 22px}
+#letter{font-size:1.04rem;line-height:2.35;white-space:pre-line;color:#fff0df;min-height:180px}
+#letter .para{display:block;margin:0 0 13px;opacity:0;transform:translateY(9px);animation:fade .85s ease forwards}
+@keyframes fade{to{opacity:1;transform:translateY(0)}}
+.signature{color:var(--gold);font-weight:700;text-align:left;margin-top:22px;font-size:1.1rem}
+.hidden{display:none!important}
+.musicline{font-size:.85rem;color:#eacfd1;margin-top:13px}
+.wish{margin-top:30px;text-align:center}
+.wish p{line-height:2;color:#f4dfe0}
+textarea{width:100%;min-height:120px;resize:vertical;border:1px solid #e8c77a77;border-radius:16px;padding:14px;background:#19050b99;color:#fff4e4;font:inherit;line-height:1.9;outline:none}
+textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #e8c77a22}
+.send{margin-top:14px}
+.note{font-size:.78rem;color:#d6bfc2;line-height:1.9;margin-top:12px}
+footer{margin-top:35px;color:#cdaeb2;font-size:.8rem}
+.heart{color:#ef8496}
+@media(max-width:480px){.wrap{padding-top:32px}.panel{border-radius:19px}.sub{font-size:.96rem}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="moon" aria-hidden="true"></div>
+  <div class="kicker">یک شب، یک نامه، یک آرزو</div>
+  <h1>یلدای نیکی جان</h1>
+  <div class="pomegranate" aria-hidden="true">❤️ 🍎 ❤️</div>
+  <p class="sub">نیکی جان، امشب یک چیز کوچولو برای تو دارم...<br>آماده‌ای؟</p>
+  <button id="openBtn">نامه‌ات را باز کن 💌</button>
+  <div class="musicline" id="musicStatus">با باز شدن نامه، آهنگ هم پخش می‌شود 🎵</div>
+
+  <section class="panel hidden" id="letterPanel" aria-live="polite">
+    <h2>برای نیکی جانم</h2>
+    <div id="letter"></div>
+    <div class="signature">با عشق فراوان، سهیل ❤️</div>
+    <div class="wish">
+      <div class="pomegranate">✨</div>
+      <h2>حالا تو یک آرزو کن</h2>
+      <p>چشماتو ببند، یه آرزوی قشنگ کن و اگر دوست داشتی اینجا برام بنویسش. ❤️</p>
+      <form action="https://formsubmit.co/suhailattaey39@gmail.com" method="POST" target="_blank">
+        <input type="hidden" name="_subject" value="آرزوی یلدای نیکی ❤️">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="text" name="_honey" style="display:none">
+        <textarea name="آرزوی نیکی" placeholder="آرزوی قشنگت رو اینجا بنویس..." required maxlength="2000"></textarea>
+        <button class="send" type="submit">آرزوم رو بفرست ❤️</button>
+      </form>
+      <div class="note">آرزوت برای سهیل از طریق ایمیل فرستاده می‌شه. برای ارسال، ممکنه صفحه تأیید سرویس باز بشه.</div>
+    </div>
+  </section>
+  <footer>ساخته‌شده با عشق، برای اولین یلدای ما <span class="heart">♥</span></footer>
+</main>
+<audio id="song" src="assets/snowman.mp3" preload="auto" loop></audio>
+<script>
+const openBtn=document.getElementById('openBtn');
+const panel=document.getElementById('letterPanel');
+const letter=document.getElementById('letter');
+const song=document.getElementById('song');
+const status=document.getElementById('musicStatus');
+const paragraphs=[
+"سلام نیکی جانم ❤️",
+"امیدوارم حالت مثل خودت خوب و خوجگل‌موجگل باشه. 😝",
+"خواستم اول از همه بگم ببخشید بابت کارهایی که می‌کنم و وقت‌هایی که شاید اذیتت می‌کنم. 😅",
+"ولی می‌خوام بدونی که بی‌نهایت دوستت دارم. البته می‌دونم که خودت هم می‌دونی، ولی خب گفتم دوباره یادآوری کنم! 😂❤️",
+"این کار رو هم هم برای عذرخواهی انجام دادم و هم برای اینکه بگم اولین شب یلدای ما مبارک، قشنگگگ مننن! 😘❤️",
+"می‌دونم شاید این کار چیز خاصی نباشه و حتی فکر کنی تکراریه، ولی فعلاً این تنها کاریه که از راه دور می‌تونم برات انجام بدم تا لبخندی روی لبات بیارم.",
+"امیدوارم همیشه بخندی و دلت شاد باشه. ❤️",
+"یلدات مبارک، نیکی جانم! ❤️"
+];
+openBtn.addEventListener('click',async()=>{
+  openBtn.disabled=true;
+  openBtn.textContent='نامه‌ات داره باز می‌شه... 💌';
+  panel.classList.remove('hidden');
+  paragraphs.forEach((p,i)=>{
+    const el=document.createElement('span');
+    el.className='para';el.textContent=p;el.style.animationDelay=(i*1.15)+'s';
+    letter.appendChild(el);
+  });
+  try{await song.play();status.textContent='در حال پخش: Snowman — Sia 🎵';}
+  catch(e){status.textContent='برای پخش آهنگ، یک بار دیگر روی صفحه لمس کن یا دکمه پخش مرورگر را بزن.';}
+  openBtn.textContent='نامه باز شد ❤️';
+  setTimeout(()=>panel.scrollIntoView({behavior:'smooth',block:'start'}),250);
+});
+</script>
+</body>
+</html>
